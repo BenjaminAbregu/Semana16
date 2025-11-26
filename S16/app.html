@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>IdeaBox</title>
+
+  <!-- Materialize CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+  <!-- Íconos de Google -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+<body class="grey lighten-4">
+
+  <!-- NAVBAR / APP BAR -->
+  <nav class="blue darken-2">
+    <div class="nav-wrapper container">
+      <a href="#" class="brand-logo">IdeaBox</a>
+    </div>
+  </nav>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <div class="container">
+
+    <!-- FORMULARIO EN UNA CARD -->
+    <div class="card white z-depth-2" style="margin-top: 2rem;">
+      <div class="card-content">
+        <span class="card-title">Registrar Nueva Idea</span>
+
+        <form>
+          <div class="input-field">
+            <input id="nombre" type="text" required>
+            <label for="nombre">Nombre</label>
+          </div>
+
+          <div class="input-field">
+            <textarea id="idea" class="materialize-textarea" required></textarea>
+            <label for="idea">Idea</label>
+          </div>
+
+          <button class="btn blue darken-2 waves-effect waves-light" type="submit">
+            Enviar <i class="material-icons right">send</i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- LISTA DE IDEAS EN CARDS -->
+    <h4 class="center-align" style="margin-top: 2rem;">Ideas Recientes</h4>
+
+    <div class="row">
+
+      <!-- CARD 1 -->
+      <div class="col s12 m6">
+        <div class="card">
+          <div class="card-content">
+            <span class="card-title">Juan</span>
+            <p>Hacer una app para gestión de reuniones.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col s12 m6">
+        <div class="card">
+          <div class="card-content">
+            <span class="card-title">Lucía</span>
+            <p>Integrar IA en el chatbot del sitio.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- BOTÓN FLOTANTE (FAB) -->
+  <div class="fixed-action-btn">
+    <a class="btn-floating btn-large red">
+      <i class="large material-icons">add</i>
+    </a>
+  </div>
+
+  <!-- Materialize JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+</body>
+</html>
